@@ -1,0 +1,90 @@
+/* Full Page Background */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a18cd1, #84fab0);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+}
+
+/* Background Animation */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Glass Card */
+.container {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    width: 500px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    color: #fff;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    height: 110px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    resize: none;
+}
+
+/* Button */
+button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff6a00, #ee0979);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+/* Button Hover */
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(255, 0, 150, 0.6);
+}
+
+/* Result Box */
+.result {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.3);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.developer {
+    margin-top: 35px;   /* pushes it down from button/result */
+    font-size: 14px;
+    text-align: center;
+    color: #ffffff;
+    opacity: 0.9;
+}
+
+.developer b {
+    color: #ffeaa7;
+}
